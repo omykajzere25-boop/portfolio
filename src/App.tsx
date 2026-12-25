@@ -5,6 +5,7 @@ import { DigitalTeacherAvatar } from './components/DigitalTeacherAvatar';
 import { FloatingInfoPanel } from './components/FloatingInfoPanel';
 import { HolographicEnvironment } from './components/HolographicEnvironment';
 import { PedagogicalSection } from './components/PedagogicalSection';
+import { ScienceMethodSection } from './components/ScienceMethodSection';
 import { TopNavBar } from './components/TopNavBar';
 import {
   FLOATING_PANELS,
@@ -225,6 +226,9 @@ export default function App() {
           window.scrollTo({ top: 0, behavior: 'smooth' });
         }}
       />
+
+      {/* SECTION 04: Ғылыми-әдістемелік жұмыс */}
+      <ScienceMethodSection />
     </div>
   );
 }
